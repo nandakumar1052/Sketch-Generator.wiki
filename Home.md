@@ -10,7 +10,7 @@
 
 
 **Link to the application:** 
-> https://huggingface.co/spaces/nandakumar1052/Sketch-Generator (courtesy of [huggingface](https://huggingface.co/) 🤗)
+> https://huggingface.co/spaces/nandakumar1052/Sketch-Generator (courtesy of [huggingface](https://huggingface.co/){:target="_blank"} 🤗)
 
 
 
